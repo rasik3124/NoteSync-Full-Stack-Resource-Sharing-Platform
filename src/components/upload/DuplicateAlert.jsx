@@ -1,19 +1,29 @@
-export default function DuplicateAlert({ data }) {
-  return (
-    <div className="mt-6 p-4 rounded-xl bg-yellow-100 text-yellow-800 border">
-      <h3 className="font-semibold text-lg">Duplicate Detected</h3>
-      <p>This document already exists.</p>
-      <p><strong>Title:</strong> {data.existing_title}</p>
-      <p><strong>Uploaded On:</strong> {data.created_at}</p>
+import { Link } from "react-router-dom";
 
-      <div className="mt-3 flex gap-3">
-        <a
-          href={`/resources/${data.resource_id}`}
-          className="px-4 py-2 rounded-xl bg-yellow-400 text-black"
+export default function DuplicateAlert({ data }) {
+  const resourceId = data.existing_resource_id ?? data.resource_id;
+
+  return (
+    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 shadow-sm animate-scale-in">
+      <h3 className="font-semibold text-lg text-amber-800">Duplicate Detected</h3>
+      <p className="text-amber-700 mt-1">This document already exists.</p>
+      <p className="text-amber-700 mt-1">
+        <strong>Title:</strong> {data.existing_title}
+      </p>
+      {data.existing_college && (
+        <p className="text-amber-700 mt-1">
+          <strong>College:</strong> {data.existing_college}
+        </p>
+        )}
+
+      {resourceId && (
+        <Link
+          to={`/resource/${resourceId}`}
+          className="inline-block mt-4 px-4 py-2 bg-amber-100 hover:bg-amber-200 text-amber-800 font-semibold rounded-lg transition"
         >
-          View Existing
-        </a>
-      </div>
+          View Existing Resource
+        </Link>
+      )}
     </div>
   );
 }

@@ -1,8 +1,8 @@
 import os
-from flask import Flask, send_from_directory
+from flask import Flask, jsonify, send_from_directory
 from flask_cors import CORS
 
-# DB
+from config import Config
 from models import db
 
 # Import models so SQLAlchemy registers them
@@ -19,62 +19,71 @@ from routes.analytics_routes import analytics_bp
 from routes.admin_routes import admin_bp
 
 
+def _upgrade_users_add_github_id():
+    """Add github_id column to users table if missing (for OAuth support)."""
+    from sqlalchemy import text
+
+    conn = db.engine.connect()
+    try:
+        if conn.dialect.name == "sqlite":
+            # Check if column exists by inspecting table info
+            result = conn.execute(text("PRAGMA table_info(users)"))
+            columns = [row[1] for row in result.fetchall()]
+            if "github_id" not in columns:
+                conn.execute(text("ALTER TABLE users ADD COLUMN github_id VARCHAR(100)"))
+                conn.commit()
+    except Exception:
+        conn.rollback()
+        raise
+    finally:
+        conn.close()
+
+
 def create_app():
     app = Flask(__name__)
+    app.config.from_object(Config)
 
-    # ----------------------------
-    # BASIC CONFIG
-    # ----------------------------
-
-    BASE_DIR = os.path.abspath(os.path.dirname(__file__))
-
-    app.config["SQLALCHEMY_DATABASE_URI"] = \
-        f"sqlite:///{os.path.join(BASE_DIR, 'database', 'database.db')}"
-
-    app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
-
-    app.config["UPLOAD_FOLDER"] = os.path.join(BASE_DIR, "uploads")
-
-    app.config["SECRET_KEY"] = os.environ.get("SECRET_KEY", "hackathon-secret")
-
-    # Ensure uploads folder exists
+    # Ensure upload folder exists
     os.makedirs(app.config["UPLOAD_FOLDER"], exist_ok=True)
 
-    # ----------------------------
-    # CORS CONFIGURATION (UPDATED)
-    # ----------------------------
-
+    # ------------------------
+    # CORS (Frontend Connection)
+    # ------------------------
     CORS(
         app,
         resources={r"/*": {"origins": "http://localhost:5173"}},
-        supports_credentials=True,
-        allow_headers=["Content-Type", "Authorization"],
-        methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"]
+        supports_credentials=True
     )
 
-    # ----------------------------
-    # INIT DB
-    # ----------------------------
-
+    # ------------------------
+    # DB INIT
+    # ------------------------
     db.init_app(app)
 
     with app.app_context():
         db.create_all()
+        # Add github_id column if missing (existing DBs created before OAuth support)
+        _upgrade_users_add_github_id()
 
-    # ----------------------------
+    # ------------------------
     # REGISTER BLUEPRINTS
-    # ----------------------------
-
+    # ------------------------
     app.register_blueprint(auth_bp, url_prefix="/auth")
     app.register_blueprint(upload_bp)
     app.register_blueprint(resource_bp)
     app.register_blueprint(analytics_bp)
     app.register_blueprint(admin_bp)
 
-    # ----------------------------
-    # STATIC FILE SERVING (Uploads)
-    # ----------------------------
+    # ------------------------
+    # HEALTH CHECK
+    # ------------------------
+    @app.route("/health")
+    def health():
+        return jsonify({"status": "NoteSync backend running"}), 200
 
+    # ------------------------
+    # SERVE UPLOADED FILES
+    # ------------------------
     @app.route("/uploads/<path:filename>")
     def serve_uploaded_file(filename):
         return send_from_directory(app.config["UPLOAD_FOLDER"], filename)
@@ -82,10 +91,6 @@ def create_app():
     return app
 
 
-# ----------------------------
-# RUN SERVER
-# ----------------------------
-
 if __name__ == "__main__":
     app = create_app()
-    app.run(debug=True)
+    app.run(debug=True, port=5000)

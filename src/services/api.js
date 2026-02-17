@@ -36,6 +36,15 @@ const auth = {
   getProfile: async () => {
     const res = await api.get("/auth/profile");
     return res.data;
+  },
+
+  updateProfile: async (data) => {
+    const res = await api.put("/auth/profile", data);
+    return res.data;
+  },
+
+  githubLogin: () => {
+    window.location.href = `${API_BASE_URL}/auth/github/login`;
   }
 };
 
@@ -69,8 +78,11 @@ const resources = {
     return res.data;
   },
 
-  download: async (id) => {
-    const res = await api.post(`/resources/${id}/download`);
+  download: async (id, asFile = false) => {
+    const url = `/resources/${id}/download${asFile ? "?direct=1" : ""}`;
+    const res = await api.post(url, null, {
+      responseType: asFile ? "blob" : "json",
+    });
     return res.data;
   },
 

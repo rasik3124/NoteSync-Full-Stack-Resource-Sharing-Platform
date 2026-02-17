@@ -1,1 +1,7 @@
 # NoteSync backend dependencies
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+python-dotenv
+PyJWT
+Werkzeug

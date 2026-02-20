@@ -1,0 +1,38 @@
+{
+  "name": "notesync-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "android:no-packager": "react-native run-android --no-packager",
+    "android:win": "powershell -ExecutionPolicy Bypass -File run-android.ps1",
+    "android:clean": "powershell -ExecutionPolicy Bypass -File clean-android.ps1",
+    "android:clean:full": "powershell -ExecutionPolicy Bypass -File clean-android.ps1 --full",
+    "check-emulator": "powershell -ExecutionPolicy Bypass -File check-emulator.ps1",
+    "ios": "react-native run-ios",
+    "start": "react-native start"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.21.0",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/native-stack": "^6.9.17",
+    "react": "18.2.0",
+    "react-native": "0.73.2",
+    "react-native-document-picker": "^9.1.1",
+    "react-native-fs": "^2.20.0",
+    "react-native-safe-area-context": "^4.8.2",
+    "react-native-screens": "^3.29.0",
+    "react-native-webview": "^13.16.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.7",
+    "@babel/preset-env": "^7.23.7",
+    "@react-native/metro-config": "0.73.2",
+    "babel-jest": "^29.7.0",
+    "jest": "^29.7.0",
+    "metro-react-native-babel-preset": "0.77.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

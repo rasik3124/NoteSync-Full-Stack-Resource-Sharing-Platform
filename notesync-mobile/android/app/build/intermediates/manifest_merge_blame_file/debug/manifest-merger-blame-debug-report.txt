@@ -1,0 +1,163 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.notesynctemp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:3:5-67
+11-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+12-->[:react-native-fs] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-fs\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-81
+12-->[:react-native-fs] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-fs\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:7:22-78
+13    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+14
+15    <queries>
+15-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-17:15
+16        <intent>
+16-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:8:9-10:18
+17            <action android:name="org.chromium.intent.action.PAY" />
+17-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-69
+17-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:9:21-66
+18        </intent>
+19        <intent>
+19-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:9-13:18
+20            <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+20-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:13-81
+20-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:21-78
+21        </intent>
+22        <intent>
+22-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:9-16:18
+23            <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS" />
+23-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:13-88
+23-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:21-85
+24        </intent>
+25    </queries>
+26    <!--
+27    This manifest file is used only by Gradle to configure debug-only capabilities
+28    for React Native Apps.
+29    -->
+30    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+30-->[com.facebook.react:react-android:0.73.2] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\09c22bbb5bd86e9e39d45f5c73b45953\transformed\jetified-react-android-0.73.2-debug\AndroidManifest.xml:16:5-78
+30-->[com.facebook.react:react-android:0.73.2] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\09c22bbb5bd86e9e39d45f5c73b45953\transformed\jetified-react-android-0.73.2-debug\AndroidManifest.xml:16:22-75
+31    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+31-->[com.facebook.flipper:flipper:0.201.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\f15d4c2cbe19659f4ae4b77cc55e1046\transformed\jetified-flipper-0.201.0\AndroidManifest.xml:14:5-76
+31-->[com.facebook.flipper:flipper:0.201.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\f15d4c2cbe19659f4ae4b77cc55e1046\transformed\jetified-flipper-0.201.0\AndroidManifest.xml:14:22-73
+32
+33    <permission
+33-->[androidx.core:core:1.9.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\9f9f3fd1e16439525052379f73eb363c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+34        android:name="com.notesynctemp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.9.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\9f9f3fd1e16439525052379f73eb363c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.9.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\9f9f3fd1e16439525052379f73eb363c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="com.notesynctemp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.9.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\9f9f3fd1e16439525052379f73eb363c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.9.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\9f9f3fd1e16439525052379f73eb363c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+38
+39    <application
+39-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:5:5-24:19
+40        android:name="com.notesynctemp.MainApplication"
+40-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:6:7-38
+41        android:allowBackup="false"
+41-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:10:7-34
+42        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+42-->[androidx.core:core:1.9.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\9f9f3fd1e16439525052379f73eb363c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+43        android:debuggable="true"
+44        android:extractNativeLibs="true"
+45        android:icon="@mipmap/ic_launcher"
+45-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:8:7-41
+46        android:label="@string/app_name"
+46-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:7:7-39
+47        android:roundIcon="@mipmap/ic_launcher_round"
+47-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:9:7-52
+48        android:theme="@style/AppTheme"
+48-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:11:7-38
+49        android:usesCleartextTraffic="true" >
+49-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\debug\AndroidManifest.xml:6:9-44
+50        <activity
+50-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:12:7-23:18
+51            android:name="com.notesynctemp.MainActivity"
+51-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:13:9-37
+52            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+52-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:15:9-118
+53            android:exported="true"
+53-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:18:9-32
+54            android:label="@string/app_name"
+54-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:14:9-41
+55            android:launchMode="singleTask"
+55-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:16:9-40
+56            android:windowSoftInputMode="adjustResize" >
+56-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:17:9-51
+57            <intent-filter>
+57-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:19:9-22:25
+58                <action android:name="android.intent.action.MAIN" />
+58-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:20:13-65
+58-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:20:21-62
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:21:13-73
+60-->C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\android\app\src\main\AndroidManifest.xml:21:23-70
+61            </intent-filter>
+62        </activity>
+63
+64        <provider
+64-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:20:9-28:20
+65            android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+65-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:21:13-83
+66            android:authorities="com.notesynctemp.fileprovider"
+66-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:22:13-64
+67            android:exported="false"
+67-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:23:13-37
+68            android:grantUriPermissions="true" >
+68-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:24:13-47
+69            <meta-data
+69-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:25:13-27:63
+70                android:name="android.support.FILE_PROVIDER_PATHS"
+70-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:26:17-67
+71                android:resource="@xml/file_provider_paths" />
+71-->[:react-native-webview] C:\Personal\Rasik\Hackathon Team\Neural Hackathon\notesync\notesync-mobile\node_modules\react-native-webview\android\build\intermediates\merged_manifest\debug\AndroidManifest.xml:27:17-60
+72        </provider>
+73
+74        <activity
+74-->[com.facebook.react:react-android:0.73.2] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\09c22bbb5bd86e9e39d45f5c73b45953\transformed\jetified-react-android-0.73.2-debug\AndroidManifest.xml:19:9-21:40
+75            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+75-->[com.facebook.react:react-android:0.73.2] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\09c22bbb5bd86e9e39d45f5c73b45953\transformed\jetified-react-android-0.73.2-debug\AndroidManifest.xml:20:13-77
+76            android:exported="false" />
+76-->[com.facebook.react:react-android:0.73.2] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\09c22bbb5bd86e9e39d45f5c73b45953\transformed\jetified-react-android-0.73.2-debug\AndroidManifest.xml:21:13-37
+77
+78        <provider
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+79            android:name="androidx.startup.InitializationProvider"
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+80            android:authorities="com.notesynctemp.androidx-startup"
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+81            android:exported="false" >
+81-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+82            <meta-data
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+84                android:value="androidx.startup" />
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\32320e2e91731929086357e2ab1334d8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\e69cf860b71ce40109b4fc64125425ef\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+86                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+86-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\e69cf860b71ce40109b4fc64125425ef\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+87                android:value="androidx.startup" />
+87-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\e69cf860b71ce40109b4fc64125425ef\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+88        </provider>
+89
+90        <meta-data
+90-->[com.facebook.soloader:soloader:0.10.5] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\ffd3c2d03ae06731ddcbda89cc8df014\transformed\jetified-soloader-0.10.5\AndroidManifest.xml:12:9-14:37
+91            android:name="com.facebook.soloader.enabled"
+91-->[com.facebook.soloader:soloader:0.10.5] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\ffd3c2d03ae06731ddcbda89cc8df014\transformed\jetified-soloader-0.10.5\AndroidManifest.xml:13:13-57
+92            android:value="false" />
+92-->[com.facebook.soloader:soloader:0.10.5] C:\Users\RASIK RAJA\.gradle\caches\transforms-3\ffd3c2d03ae06731ddcbda89cc8df014\transformed\jetified-soloader-0.10.5\AndroidManifest.xml:14:13-34
+93    </application>
+94
+95</manifest>
